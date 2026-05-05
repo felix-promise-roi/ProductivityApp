@@ -1,0 +1,5 @@
+timestamp,app_name,window_title,tab_title,tab_url,duration_seconds
+2026-05-05 14:27:50,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 122×39,,,3.4
+2026-05-05 14:28:03,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,13.34
+2026-05-05 14:28:10,Python,activity_monitor_1.py - /Users/felix.markman/Downloads/activity_monitor_1.py (3.10.5),,,6.46
+2026-05-05 14:28:13,Claude,Claude,,,3.48

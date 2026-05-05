@@ -1,0 +1,24 @@
+timestamp,app_name,window_title,tab_title,tab_url,duration_seconds
+2026-05-05 14:29:12,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 122×39,,,6.6
+2026-05-05 14:29:22,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,9.89
+2026-05-05 14:29:44,Claude,Claude,,,22.87
+2026-05-05 14:29:55,WhatsApp,‎WhatsApp,,,10.19
+2026-05-05 14:29:58,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,3.25
+2026-05-05 14:30:11,Claude,Claude,,,12.84
+2026-05-05 14:30:14,WhatsApp,‎WhatsApp,,,3.2
+2026-05-05 14:30:27,Claude,Claude,,,12.82
+2026-05-05 14:31:19,WhatsApp,‎WhatsApp,,,51.94
+2026-05-05 14:31:22,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 122×39,,,3.38
+2026-05-05 14:31:39,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,16.57
+2026-05-05 14:32:34,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,54.91
+2026-05-05 14:32:37,Python,,,,3.2
+2026-05-05 14:32:56,Python,activity_monitor_2.py - /Users/felix.markman/Downloads/activity_monitor_2.py (3.10.5),,,19.42
+2026-05-05 14:35:16,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,139.79
+2026-05-05 14:35:29,Claude,Claude,,,12.94
+2026-05-05 14:35:32,Google Chrome,Inbox (110) - felix@promiseroi.com - Promise ROI Mail - Google Chrome - Felix (Promise ROI),Inbox (110) - felix@promiseroi.com - Promise ROI Mail,https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox,3.42
+2026-05-05 14:35:42,Google Chrome,Speaker Connections - Has Started - come and join us! - felix@promiseroi.com - Promise ROI Mail - Google Chrome - Felix (Promise ROI),Speaker Connections - Has Started - come and join us! - felix@promiseroi.com - Promise ROI Mail,https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzQgLjRqrPPwQphLCVzZJsFtDdWL,9.95
+2026-05-05 14:35:46,Claude,Claude,,,3.24
+2026-05-05 14:36:27,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,41.9
+2026-05-05 14:36:34,sublime_text,"activity_monitor.py — Applio Logs, tNV_AddSubscriptionOnContracts, Applio sandbox logs 2, Applio Production Logs 2, payInvoiceButton, dxbld lwc, Quote Flows, flows",,,6.41
+2026-05-05 14:36:50,Claude,Claude,,,15.99
+2026-05-05 14:36:56,Finder,activity-dashboard,,,6.45

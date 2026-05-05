@@ -1,0 +1,53 @@
+timestamp,app_name,window_title,tab_title,tab_url,duration_seconds
+2026-05-05 14:07:12,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 115×28,,,6.72
+2026-05-05 14:07:25,Google Chrome,Productivity Policeman - Google Chrome - Felix (Promise ROI),Productivity Policeman,http://localhost:8080/,13.24
+2026-05-05 14:07:35,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 115×28,,,9.7
+2026-05-05 14:07:42,Google Chrome,Productivity Policeman - Google Chrome - Felix (Promise ROI),Productivity Policeman,http://localhost:8080/,6.72
+2026-05-05 14:07:48,Finder,Mac,,,6.52
+2026-05-05 14:07:55,Preview,Screenshot 2026-02-27 at 3.58.24 PM,,,6.47
+2026-05-05 14:07:58,Finder,Mac,,,3.26
+2026-05-05 14:08:01,Claude,Claude,,,3.32
+2026-05-05 14:08:08,Google Chrome,Productivity Policeman - Google Chrome - Felix (Promise ROI),Productivity Policeman,http://localhost:8080/,6.61
+2026-05-05 14:08:15,Finder,Mac,,,6.45
+2026-05-05 14:08:18,Preview,Screenshot 2026-05-05 at 1.35.02 PM,,,3.23
+2026-05-05 14:08:21,Preview,,,,3.24
+2026-05-05 14:08:24,Preview,Screenshot 2026-05-05 at 11.39.23 AM,,,3.35
+2026-05-05 14:08:28,Finder,⁨Desktop⁩ — Local,,,3.18
+2026-05-05 14:09:03,Claude,Claude,,,35.08
+2026-05-05 14:09:06,Preview,Screenshot 2026-05-05 at 2.08.04 PM,,,3.22
+2026-05-05 14:09:09,Finder,⁨Desktop⁩ — Local,,,3.23
+2026-05-05 14:10:32,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 115×28,,,83.14
+2026-05-05 14:10:42,Claude,Claude,,,9.75
+2026-05-05 14:12:12,Google Chrome,Defining AI Through Health Ranger's Lens - Google Gemini - Google Chrome - Felix (Promise ROI),Defining AI Through Health Ranger's Lens - Google Gemini,https://gemini.google.com/app/b4b5c9d33bf0a388,89.88
+2026-05-05 14:12:18,sublime_text,"activity_monitor.py — Applio Logs, tNV_AddSubscriptionOnContracts, Applio sandbox logs 2, Applio Production Logs 2, payInvoiceButton, dxbld lwc, Quote Flows, flows",,,6.52
+2026-05-05 14:12:22,Claude,Claude,,,3.2
+2026-05-05 14:12:25,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 115×28,,,3.22
+2026-05-05 14:12:31,Finder,⁨Desktop⁩ — Local,,,6.43
+2026-05-05 14:12:34,Finder,Mac,,,3.22
+2026-05-05 14:13:10,Finder,activity-dashboard,,,35.41
+2026-05-05 14:13:30,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,19.95
+2026-05-05 14:13:33,Microsoft PowerPoint,,,,3.46
+2026-05-05 14:13:43,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,9.66
+2026-05-05 14:13:46,Finder,⁨Desktop⁩ — Local,,,3.39
+2026-05-05 14:13:49,Finder,Downloads,,,3.22
+2026-05-05 14:13:53,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,3.8
+2026-05-05 14:14:09,Microsoft PowerPoint,From Uncertain to Unstoppable 2.pptx,,,16.07
+2026-05-05 14:14:13,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,3.2
+2026-05-05 14:14:16,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,3.23
+2026-05-05 14:14:19,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,3.2
+2026-05-05 14:14:22,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,3.21
+2026-05-05 14:14:29,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,6.43
+2026-05-05 14:14:32,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,3.23
+2026-05-05 14:14:35,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,3.21
+2026-05-05 14:14:38,Microsoft PowerPoint,From Uncertain to Unstoppable 3.pptx,,,3.2
+2026-05-05 14:14:48,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,9.8
+2026-05-05 14:14:54,Notion,Summit Weeks,,,6.41
+2026-05-05 14:15:33,Microsoft PowerPoint,From Uncertain to Unstoppable 4.pptx,,,38.74
+2026-05-05 14:15:37,Brave Browser,Legacy Player | TTSReader - Brave,Legacy Player | TTSReader,https://ttsreader.com/legacy/,3.38
+2026-05-05 14:15:40,Google Chrome,Inbox (111) - felix@promiseroi.com - Promise ROI Mail - Google Chrome - Felix (Promise ROI),Inbox (111) - felix@promiseroi.com - Promise ROI Mail,https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox,3.42
+2026-05-05 14:15:43,Brave Browser,Legacy Player | TTSReader - Brave,Legacy Player | TTSReader,https://ttsreader.com/legacy/,3.35
+2026-05-05 14:15:47,Google Chrome,(89) Education | Aman Merchant | LinkedIn - High memory usage - 817 MB - Google Chrome - Felix (Mr. Steelbrick),(89) Education | Aman Merchant | LinkedIn,https://www.linkedin.com/in/amanmerchant/details/education/,3.39
+2026-05-05 14:15:50,Google Chrome,Inbox (110) - felix@promiseroi.com - Promise ROI Mail - Google Chrome - Felix (Promise ROI),Inbox (110) - felix@promiseroi.com - Promise ROI Mail,https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox,3.18
+2026-05-05 14:16:19,Claude,Claude,,,28.95
+2026-05-05 14:16:22,Python,,,,3.22
+2026-05-05 14:16:25,Python,activity_monitor.py - /Users/felix.markman/Downloads/activity_monitor.py (3.10.5),,,3.19

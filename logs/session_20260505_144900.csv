@@ -1,0 +1,4 @@
+timestamp,app_name,window_title,tab_title,tab_url,duration_seconds
+2026-05-05 14:49:06,Terminal,"Mac —  activity_monitor.py 2>&1 — ""/Users/felix.markman/Documents/Bold — osascript ◂ python activity_monitor.py — 122×39",,,6.62
+2026-05-05 14:49:10,Google Chrome,,Activity Monitor,http://localhost:8080/,3.22
+2026-05-05 14:49:13,Terminal,"Mac —  activity_monitor.py 2>&1 — ""/Users/felix.markman/Documents/Bold — osascript ◂ python activity_monitor.py — 122×39",,,3.47

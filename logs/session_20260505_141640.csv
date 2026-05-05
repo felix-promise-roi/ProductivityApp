@@ -1,0 +1,20 @@
+timestamp,app_name,window_title,tab_title,tab_url,duration_seconds
+2026-05-05 14:16:47,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 122×39,,,6.53
+2026-05-05 14:16:57,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,9.85
+2026-05-05 14:17:03,Finder,Downloads,,,6.51
+2026-05-05 14:17:07,Preview,Screenshot 2026-05-05 at 2.08.04 PM,,,3.21
+2026-05-05 14:17:10,Finder,⁨Desktop⁩ — Local,,,3.25
+2026-05-05 14:17:20,Preview,Screenshot 2026-05-05 at 11.39.23 AM,,,10.02
+2026-05-05 14:17:27,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,6.64
+2026-05-05 14:17:36,Google Chrome,Inbox (110) - felix@promiseroi.com - Promise ROI Mail - Google Chrome - Felix (Promise ROI),Inbox (110) - felix@promiseroi.com - Promise ROI Mail,https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox,9.8
+2026-05-05 14:17:43,Preview,Screenshot 2026-05-05 at 11.39.23 AM,,,6.55
+2026-05-05 14:18:13,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,29.93
+2026-05-05 14:18:16,Preview,Screenshot 2026-05-05 at 11.39.23 AM,,,3.22
+2026-05-05 14:18:19,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 122×39,,,3.33
+2026-05-05 14:21:12,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,172.6
+2026-05-05 14:21:15,Terminal,Mac — python3 activity_monitor.py — python3 — osascript ◂ Python activity_monitor.py — 122×39,,,3.31
+2026-05-05 14:21:25,Google Chrome,Activity Monitor - Google Chrome - Felix (Promise ROI),Activity Monitor,http://localhost:8080/,9.9
+2026-05-05 14:22:20,Preview,Screenshot 2026-05-05 at 11.39.23 AM,,,54.52
+2026-05-05 14:22:23,Finder,Downloads,,,3.21
+2026-05-05 14:22:26,Preview,Screenshot 2026-05-05 at 11.39.23 AM,,,3.22
+2026-05-05 14:22:55,Claude,Claude,,,28.71
